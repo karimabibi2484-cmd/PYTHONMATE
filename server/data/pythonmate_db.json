@@ -1,0 +1,14 @@
+{
+  "conversations": {},
+  "chatMessages": [],
+  "userFeedback": [],
+  "searchHistory": [],
+  "completedTopics": [],
+  "mlModelInfo": {
+    "version": 1,
+    "activeModel": "Logistic Regression",
+    "trainedAt": "2026-12-25T11:24:10.522Z",
+    "datasetSize": 532,
+    "f1Score": 98.6
+  }
+}

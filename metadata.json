@@ -1,0 +1,6 @@
+{
+  "name": "PYTHONMATE",
+  "description": "Personal Python question-answering, debugging, code explanation, and intelligent learning assistant powered by NLP, ML classification, DSA retrieval, and official Python references.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
